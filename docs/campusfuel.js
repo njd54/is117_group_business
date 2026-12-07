@@ -89,7 +89,7 @@ function restoreReceipt() {
       showReceipt(null, "The saved demo receipt could not be read.");
       return;
     }
-    showReceipt(record, "Saved in this browser. No order was placed.");
+    showReceipt(record, `Saved in this browser · Receipt restored for ${record.pickup} demo pickup. No order was placed.`);
   } catch {
     showReceipt(null, "The saved demo receipt could not be read.");
   }
@@ -140,7 +140,7 @@ byId("edit").addEventListener("click", () => {
 byId("confirm").addEventListener("click", () => {
   if (!reviewedOrder) return;
   const record = reviewedOrder;
-  let message = "Saved in this browser. No order was placed.";
+  let message = `Demo receipt saved for ${record.pickup} pickup. Find it under Receipt after reloading in this browser. No order was placed.`;
   try {
     localStorage.setItem(receiptKey, JSON.stringify(record));
   } catch {

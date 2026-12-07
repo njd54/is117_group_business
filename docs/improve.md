@@ -36,6 +36,8 @@ Review the reported friction together and record the decision and reason in the 
 
 ## Contributions and cross-checks
 
+For the final demo, a separate Codex-assisted revision clarifies the pickup time when a receipt is saved or restored and tells users where to find it after reloading. JavaScript checks verified both messages in A and B with simulated browser storage. The change was identified during final-demo preparation and is documented separately from Issue #3. [Receipt code](campusfuel.js) · [Group final demo](https://njd54.github.io/is117_group_business/final.html)
+
 | Teammate | Documented contribution | Build and cross-check evidence to add |
 | --- | --- | --- |
 | Nicholas Duarte ([njd54](https://github.com/njd54)) | Competitor ordering research and Alex’s task. [Research](njd54-research.md) | Record actual build or fix work and what Nicholas checked in Abhinav’s work. |
