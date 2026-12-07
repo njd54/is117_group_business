@@ -2,7 +2,7 @@
 
 **CampusFuel · IS117-007 Group Business · Review 4**
 
-**Status** — Baseline chosen for review. Outside-classmate observation, feedback-driven revision, and same-reviewer retry are pending.
+**Status** — Baseline review requested in Issue #3 and an initial comment received. Specific observations, a feedback-driven revision, and a same-reviewer retry are pending.
 
 ## Launch candidate and setup
 
@@ -23,10 +23,10 @@ After the task, ask the reviewer what told them they were done. Have them docume
 
 | Evidence | Status |
 | --- | --- |
-| Review request, date and channel | Pending |
-| Outside classmate’s GitHub issue, version, and test setup | Pending |
-| Observed friction and outcome | Pending |
-| Team decision and reason | Pending feedback |
+| Review request, date and channel | [GitHub Issue #3](https://github.com/njd54/is117_group_business/issues/3), opened December 7, 2026, requesting a test of B. |
+| Reviewer feedback and test setup | [Outside reviewer’s comment](https://github.com/njd54/is117_group_business/issues/3#issuecomment-7493887202). Device and browser details were not recorded. |
+| Observed friction and outcome | Reviewer wrote “everything works.” The comment does not describe where they paused, what confirmed completion, or whether they reopened the receipt. Issue #3 was closed before a fix or retry was recorded. |
+| Team decision and reason | Pending a specific observation that can guide a meaningful change. |
 | Meaningful change and linked commit or PR referencing the issue | Pending decision |
 | Same reviewer’s retry and observed outcome | Pending fix |
 
