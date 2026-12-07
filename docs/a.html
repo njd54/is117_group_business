@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CampusFuel · Browse the menu</title>
+  <link rel="stylesheet" href="campusfuel.css">
+  <script src="campusfuel.js" defer></script>
+</head>
+<body data-version="a">
+  <a class="skip" href="#main">Skip to order</a>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">CampusFuel</a>
+      <nav aria-label="Site">
+        <a href="a.html" aria-current="page">A · Menu</a>
+        <a href="b.html">B · Quick order</a>
+        <a href="#cafe">Café &amp; Study</a>
+        <a href="#receipt">Receipt</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <div class="hero">
+      <p class="eyebrow">Campus café · Demo</p>
+      <h1>Browse the menu</h1>
+      <p>Find something for your next campus break.</p>
+      <p class="note">Fictional prices and pickup slots. No payment or real pickup.</p>
+    </div>
+    <section id="menu" aria-labelledby="menu-title">
+      <h2 id="menu-title">Drinks</h2>
+      <div id="cards" class="cards"></div>
+    </section>
+    <form id="order" class="panel" hidden>
+      <h2 id="order-title" tabindex="-1">Customize your drink</h2>
+      <div id="fields" class="fields"></div>
+      <p id="total" role="status"></p>
+      <button>Review demo order</button>
+    </form>
+    <noscript><p>Enable JavaScript to use the demo order and receipt.</p></noscript>
+    <section id="review" class="panel" hidden aria-labelledby="review-title">
+      <h2 id="review-title" tabindex="-1">Review demo pickup</h2>
+      <dl id="review-details"></dl>
+      <div class="actions">
+        <button id="confirm" type="button">Save demo receipt</button>
+        <button id="edit" type="button" class="secondary">Edit order</button>
+      </div>
+    </section>
+    <section id="receipt" class="panel" aria-labelledby="receipt-title">
+      <h2 id="receipt-title" tabindex="-1">Demo receipt</h2>
+      <p id="receipt-status" role="status">No saved demo receipt.</p>
+      <dl id="receipt-details" hidden></dl>
+      <button id="clear" type="button" class="secondary" hidden>Clear receipt</button>
+    </section>
+    <section id="cafe" class="panel" aria-labelledby="cafe-title">
+      <h2 id="cafe-title">Café &amp; Study</h2>
+      <dl>
+        <dt>Study seating</dt><dd>Proposed. No seat reservations.</dd>
+        <dt>Hours</dt><dd>Unknown.</dd>
+        <dt>Wi-Fi</dt><dd>Availability unknown.</dd>
+      </dl>
+      <h3>Before your study break</h3>
+      <p>Check opening hours, ask about seating and Wi-Fi, and check whether pickup is available.</p>
+    </section>
+  </main>
+</body>
+</html>
